@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg, #7BAD4E 0%, #2C805E 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.header{
+    max-width: 1350px;
+    background-image: url("../img/faq.png");
+    min-height: 45vh;
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+.navbar{
+    display: flex;
+    max-width: 1200px;
+    height: 3.5rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-inline: auto;
+    /* efel bg blur */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+
+.nav-logo{
+    font-size: 24px;
+    padding-left: 12px;
+    font-weight: 700;
+    color: #70B2B2;
+}
+
+.nav-logo span{
+    color: aliceblue;
+}
+
+.menu{
+    display: flex;
+    flex: 1;
+    list-style: none;
+    margin-inline:auto;
+    gap: 12px;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #ffffff;
+}
+
+.nav-btn{
+    margin-right: 12px;
+    width: 65px;
+    height: 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #70B2B2;
+    color: #ffffff;
+}
+
+.nav-link {
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link.active {
+    color: #ffffff;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    width: 60%;
+    height: 6px;
+    background: #70B2B2; 
+    border-radius: 999px;
+    transform: translateX(-50%);
+}
+
+.header-title{
+    max-width: 590px;
+    margin-top: 20px;
+    margin-left: 45px;
+    color: #ffffff;
+}
+
+.header-title h2{
+    font-size: 55px;
+}
+
+.header-title p{
+    color: #464141;
+}
+
+/* question section */
+
+.form-questions{
+    padding: 4rem 1.5rem;
+}
+
+.form-container{
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.questions{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.question{
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.question .top{
+    width: 100%;
+    justify-content: space-between;
+    background: transparent;
+    border: none;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.question h5{
+    font-size: 16px;
+}
+
+.question i{
+    transition: transform 0.3s ease;
+}
+
+.answer{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 1rem;
+}
+
+.answer p {
+    padding-bottom: 1rem;
+    color: #aeaeae;
+}
+
+.question.active .answer{
+    max-height: 200px;
+}
+
+.question.active i{
+    transform: rotate(180deg);
+}
+
+/* footer */
+footer{
+    background-color:#7BAD4E ;
+    max-width: 1350px;
+    display: flex;
+    height: 200px;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-inline: auto;
+    padding-bottom: 12px;
+}
+
+.foot-logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #70B2B2;
+}
+
+.foot-logo span{
+    color: aliceblue;
+}
+
+footer .logo-moto{
+    max-width: 300px;
+    padding: 40px;
+}
+
+footer p{
+    color: #ffffff;
+}
+
+.navigasi{
+    margin-top: 30px;
+    max-width: 250px;
+    list-style: none;
+}
+
+.navigasi h3{
+    color: #70B2B2;
+}
+
+.found-us h3{
+    color: #70B2B2;
+}
+
+.navigasi li{
+    list-style: none;
+    color: #ffffff;
+    padding-bottom: 3px;
+}
+
+.navigasi .footer-menu a{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.navigasi .footer-menu a:hover{
+    color: #70B2B2;
+}
+
+
+.found-us{
+    margin-top: 30px;
+    margin-right: 50px;
+    max-width: 300px;
+}
+
+.found-us .foot-icon i{
+    color: #70B2B2;
+    font-size: 20px;
+}
+
+.found-us .foot-icon a{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.found-us .foot-icon a:hover{
+    color: #70B2B2;
+}
+
+.foot-icon {
+    display: flex;
+    gap: 12px;
+    padding-bottom: 3px;
+}

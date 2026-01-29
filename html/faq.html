@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/2951e753d0.js" crossorigin="pro"></script>
+    <title>FAQ - EduLotim</title>
+    <link rel="stylesheet" href="../css/faq.css">
+</head>
+<body>
+    <section class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">EDU<span>LOTIM</span></a>
+
+            <ul class="menu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">Artikel</a></li>
+                <li><a href="#" class="nav-link">Event</a></li>
+                <li><a href="#" class="nav-link active">FAQ</a></li>
+            </ul>
+
+            <button class="nav-btn">Daftar</button>
+        
+        </nav>
+
+        <div class="header-title">
+            <h2>FAQ</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Placeat laboriosam ipsum blanditiis facilis, quis dolores magnam sint mollitia eius eveniet et iusto, tempore, consequatur cupiditate impedit minus fuga quidem.</p>
+        </div>
+    <!-- penutup section hero -->
+    </section>
+
+    <section class="form-questions">
+  <div class="form-container">
+    <div class="questions">
+
+      <div class="question">
+        <button class="top">
+          <h5>Apa itu EDULOTIM?</h5>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+
+        <div class="answer">
+          <p>
+            EDULOTIM adalah website edukasi yang menyediakan informasi
+            dan pembelajaran mengenai lingkungan dan isu sosial.
+          </p>
+        </div>
+      </div>
+
+      <div class="question">
+        <button class="top">
+          <h5>Apakah EDULOTIM gratis?</h5>
+          <i class="fa-solid fa-caret-down"></i>
+        </button>
+
+        <div class="answer">
+          <p>
+            Ya, seluruh konten EDULOTIM dapat diakses secara gratis.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+        <div class="logo-moto">
+            <a href="#" class="foot-logo">EDU<span>LOTIM</span></a>
+            <p>Jaga Alam, Jaga Manusia Mereka akan menjagamu.</p>
+        </div>
+
+        <div class="navigasi">
+            <h3 class="judul-footer">NAVIGASI</h3>
+            <ul class="footer-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">Event</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div class="found-us">
+            <H3 class="judul-footer">FOUND US</H3>
+            
+            <div class="foot-icon">
+                <i class="fa-brands fa-github"></i>
+                <p><a href="#">Github</a></p>
+            </div>
+            <div class="foot-icon">
+                <i class="fa-brands fa-instagram"></i>
+                <p><a href="#">Instagram</a></p>
+            </div>
+            <div class="foot-icon">
+                <i class="fa-brands fa-square-facebook"></i>
+                <p><a href="#">Facebook</a></p>
+            </div>
+        </div>
+
+    </footer>
+
+<script>
+  const questions = document.querySelectorAll(".question");
+
+  questions.forEach(question => {
+    const button = question.querySelector(".top");
+
+    button.addEventListener("click", () => {
+      questions.forEach(q => q.classList.remove("active"));
+
+      question.classList.add("active");
+    });
+  });
+</script>
+</body>
+</html>

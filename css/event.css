@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg, #7BAD4E 0%, #2C805E 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.header{
+    width: 100%;
+    background-image: url("../img/online-event.jpg");
+    min-height: 45vh;
+    background-position: center;
+    background-size: cover;
+    margin-inline: auto;
+}
+
+
+
+.navbar{
+    display: flex;
+    max-width: 1200px;
+    height: 3.5rem;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-inline: auto;
+    /* efel bg blur */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+
+.nav-logo{
+    font-size: 24px;
+    padding-left: 12px;
+    font-weight: 700;
+    color: #70B2B2;
+}
+
+.nav-logo span{
+    color: aliceblue;
+}
+
+.menu{
+    display: flex;
+    flex: 1;
+    list-style: none;
+    margin-inline:auto;
+    gap: 12px;
+    justify-content: center;
+    cursor: pointer;
+    flex-wrap: wrap;
+    transition: all 0.3s ease;
+    color: #ffffff;
+}
+
+.nav-btn{
+    margin-right: 12px;
+    width: 65px;
+    height: 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #70B2B2;
+    color: #ffffff;
+}
+
+.nav-link {
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link.active {
+    color: #ffffff;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    width: 60%;
+    height: 6px;
+    background: #70B2B2; 
+    border-radius: 999px;
+    transform: translateX(-50%);
+}
+
+.header-title{
+    max-width: 590px;
+    margin-inline: auto;
+    padding: 2rem 1.5rem;
+    justify-content: start;
+    color: #ffffff;
+}
+
+.header-title h2{
+    font-size: 55px;
+}
+
+.header-title p{
+    color: #464141;
+}
+
+/* events */
+.events{
+    padding: 40px 0;
+}
+
+.events-container{
+    max-width: 1100px;
+    margin-inline: auto;
+    padding: 0 1rem;
+    overflow-y: auto;
+    padding-right: 10px;
+    scroll-behavior: smooth;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    color: #ffffff;
+}
+
+.card img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 16 / 9;
+    border-radius: 6px;
+}
+
+.card .card-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card h6{
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.card p{
+    font-size: 13px;
+}
+
+/* footer */
+footer{
+    background-color:#7BAD4E ;
+    max-width: 1350px;
+    display: flex;
+    height: 200px;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-inline: auto;
+    padding-bottom: 12px;
+}
+
+.foot-logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #70B2B2;
+}
+
+.foot-logo span{
+    color: aliceblue;
+}
+
+footer .logo-moto{
+    max-width: 300px;
+    padding: 40px;
+}
+
+footer p{
+    color: #ffffff;
+}
+
+.navigasi{
+    margin-top: 30px;
+    max-width: 250px;
+    list-style: none;
+}
+
+.navigasi h3{
+    color: #70B2B2;
+}
+
+.found-us h3{
+    color: #70B2B2;
+}
+
+.navigasi li{
+    list-style: none;
+    color: #ffffff;
+    padding-bottom: 3px;
+}
+
+.navigasi .footer-menu a{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.navigasi .footer-menu a:hover{
+    color: #70B2B2;
+}
+
+
+.found-us{
+    margin-top: 30px;
+    margin-right: 50px;
+    max-width: 300px;
+}
+
+.found-us .foot-icon i{
+    color: #70B2B2;
+    font-size: 20px;
+}
+
+.found-us .foot-icon a{
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.found-us .foot-icon a:hover{
+    color: #70B2B2;
+}
+
+.foot-icon {
+    display: flex;
+    gap: 12px;
+    padding-bottom: 3px;
+}
